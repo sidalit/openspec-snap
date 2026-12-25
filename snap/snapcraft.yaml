@@ -6,17 +6,23 @@ icon: snap/gui/openspec.png
 summary: Spec-driven development for AI coding assistants
 description: |
   OpenSpec adds a lightweight spec layer to your project, so you and your AI
-  coding assistant agree on what to build before any code is written. It
-  sets up skills and commands for Claude Code, Cursor, Codex, GitHub Copilot
-  and 20+ other assistants, and manages proposals, specs and their archive.
+  coding assistant agree on what to build before any code is written. It sets
+  up skills and commands for Claude Code, Cursor, Codex, GitHub Copilot and
+  20+ other assistants, and manages proposals, specs and their archive.
 
-  **Examples**
+  **Getting started**
+
+  Set up a project, then list, check and archive its changes:
 
      cd ~/my-project
      openspec init
      openspec list
      openspec validate --all
      openspec archive add-dark-mode
+
+  **Access**
+
+  OpenSpec works on projects in your home directory.
 license: MIT
 grade: stable
 confinement: strict
